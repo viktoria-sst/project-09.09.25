@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF_8" />
+    <meta name="viewport" content="width=devise-width, initial-scale=1" />
+    <title>car world</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="js/script.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__row">
+        <a href="#hero" class="logo">car<span>world</span></a>
+        <button class="burger" aria-label="меню">
+          <span></span> <span></span> <span></span>
+        </button>
+
+        <nav class="nav">
+          <ul>
+            <li><a href="#hero">головна</a></li>
+            <li><a href="#about">про нас</a></li>
+            <li><a href="#gallery">автопарк</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">контакти</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section id="hero" class="hero">
+      <div class="hero__content">
+        <h1>власний сайт</h1>
+        <p>швидкість. стиль.</p>
+        <a href="#about" class="btn">дізнатися більше</a>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>про нас</h2>
+        <p>
+          цей сайт зроблений для залікового проєкту. використані HTML, CSS, JS
+          та адаптивність
+        </p>
+      </div>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <h2>автопарк</h2>
+        <div class="carousel">
+          <button class="prev"><</button>
+          <div class="carousel__track">
+            <img
+              src="https://i.pinimg.com/736x/8c/b1/50/8cb15026e678ef70206302ab249bfec1.jpg"
+              alt="авто 1"
+              width="350"
+              height="450"
+            />
+            />
+            <img
+              src="https://i.pinimg.com/736x/a7/31/ec/a731ecc8f4d5109ea0481f98ddadcf29.jpg"
+              alt="авто 2"
+              width="350"
+              height="450"
+            />
+            <img
+              src="https://i.pinimg.com/736x/1c/36/f6/1c36f6b8d91b2de65d24dd24e67339c2.jpg"
+              alt="авто 3"
+              width="350"
+              height="450"
+            />
+            <img
+              src="https://i.pinimg.com/1200x/27/b4/a6/27b4a6ca8c0c1fcd7f019e6880e8cd0e.jpg"
+              width="350"
+              height="450"
+            />
+          </div>
+          <button class="next">></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="FAQ" class="section FAQ">
+      <div class="container">
+        <h3>питання та відповіді</h3>
+        <div class="accordion">
+          <div class="item">
+            <button class="question">
+              Lorem, ipsum dolor sit amet consectetur adipisicing.
+            </button>
+            <div class="answer">Lorem ipsum dolor sit amet.</div>
+          </div>
+          <div class="item">
+            <button class="question">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              Reprehenderit?
+            </button>
+            <div class="answer">Lorem ipsum dolor sit amet consectetur.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact" class="footer">
+      <div class="container">
+        <h4>Lorem, ipsum dolor.</h4>
+        <form id="contactForm">
+          <input type="text" name="name" placeholder="ваше ім'я" required />
+          <input type="email" name="email" placeholder="ваш email" required />
+          <textarea
+            name="message"
+            placeholder="ваше повідомлення"
+            required
+          ></textarea>
+          <button type="submit" class="btn">надіслати</button>
+        </form>
+        <p>&copy; <span id="year"></span> мій сайт</p>
+      </div>
+    </footer>
+  </body>
+</html>

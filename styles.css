@@ -1,0 +1,159 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: rgb(131, 23, 23);
+  color: black;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200 px;
+  margin: auto;
+}
+
+.header {
+  background: rgba(20, 13, 13, 0.7);
+  position: sticky;
+  top: 0;
+  padding: 10 px 0;
+}
+
+.header__row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: rgb(0, 0, 0);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 20px;
+}
+.logo span {
+  color: rgb(0, 0, 0);
+  @media (max-width: 768px) {
+  }
+  .nav ul {
+    display: none;
+    flex-direction: column;
+  }
+  .nav ul.open {
+    display: flex;
+  }
+
+  .burger {
+    display: flex;
+  }
+}
+.burger span {
+  width: 25px;
+  height: 3px;
+  background: #07050f;
+}
+@media (max-width: 425px) {
+  .hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    color: rgba(49, 19, 19, 0.534);
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+  .hero::content {
+    background: rgba(red, green, blue, alpha) padding 30 px 50 px;
+    border-radius: 12px;
+    background: filter blur;
+  }
+}
+.hero__content {
+  background: rgba(68, 6, 6, 0.658);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 600px;
+}
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: rgb(255, 255, 255);
+  color: #000000;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.section {
+  padding: 50px 0;
+}
+.section h2 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+.carousel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.carousel__track {
+  display: flex;
+  overflow: cover;
+  width: 80%;
+}
+@media (max-width: 1280px) {
+  .carousel__track img {
+    width: 280px;
+    height: auto;
+  }
+}
+.prev,
+.next {
+  background: rgb(202, 147, 147);
+  border: none;
+  font-size: 24px;
+  padding: 10px;
+  cursor: pointer;
+}
+.accordion .item {
+  margin-bottom: 10px;
+}
+.accordion .question {
+  width: 100%;
+  padding: 10px;
+  background: #520101d3;
+  color: rgb(255, 255, 255);
+  border: none;
+  text-align: left;
+  cursor: pointer;
+}
+.accordion .answer {
+  display: none;
+  padding: 10px;
+  background: #6b1e1e;
+}
+.footer {
+  background: #5c0202;
+  padding: 20px 0;
+  text-align: center;
+}
+.footer form {
+  display: grid;
+  gap: 10px;
+  max-width: 400px;
+  margin: auto;
+}
+.footer input,
+.footer textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+img {
+  margin: 10px;
+}
